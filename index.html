@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growing Brains. What Are the Rules? — Her Health Stack</title>
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      max-width: 680px;
+      margin: 60px auto;
+      padding: 0 24px;
+      background: #fafaf8;
+      color: #1a1a1a;
+      line-height: 1.75;
+      font-size: 18px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.4em;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .deck {
+      font-style: italic;
+      font-size: 1.1em;
+      color: #444;
+      margin-bottom: 36px;
+      border-left: 3px solid #c8a96e;
+      padding-left: 16px;
+    }
+
+    .perspective-box {
+      background: #f0ede6;
+      border-left: 4px solid #c8a96e;
+      padding: 18px 22px;
+      margin: 32px 0;
+      font-size: 0.95em;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .perspective-box strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.85em;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #8a6d3b;
+    }
+
+    .takeaways {
+      margin: 36px 0;
+      border-top: 1px solid #ddd;
+      border-bottom: 1px solid #ddd;
+      padding: 24px 0;
+    }
+
+    .takeaway-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 14px;
+      align-items: flex-start;
+    }
+
+    .takeaway-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .takeaway-num {
+      font-family: 'Courier New', monospace;
+      font-weight: 700;
+      font-size: 0.85em;
+      color: #c8a96e;
+      min-width: 28px;
+      padding-top: 2px;
+    }
+
+    .takeaway-text {
+      font-size: 0.97em;
+      color: #222;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.25em;
+      font-weight: 700;
+      margin-top: 52px;
+      margin-bottom: 18px;
+      color: #1a1a1a;
+      border-bottom: 1px solid #e0dbd2;
+      padding-bottom: 8px;
+    }
+
+    p {
+      margin: 0 0 20px 0;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e0dbd2;
+      margin: 40px 0;
+    }
+
+    .disclosure {
+      font-size: 0.82em;
+      color: #777;
+      font-style: italic;
+      margin-top: 48px;
+      border-top: 1px solid #e0dbd2;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Growing Brains. What Are the Rules?</h1>
+
+  <div class="deck">
+    I was in a room watching lab-grown neurons balance a pole. An AI diagnosed a seizure in a dish of human brain tissue and administered a drug to stop it. We don't have rules for any of this yet.
+  </div>
+
+  <div class="takeaways">
+    <div class="takeaway-item">
+      <span class="takeaway-num">01</span>
+      <span class="takeaway-text">Brain organoids are real, working human neural tissue grown in a lab from stem cells. They are not a simulation.</span>
+    </div>
+    <div class="takeaway-item">
+      <span class="takeaway-num">02</span>
+      <span class="takeaway-text">The UCSC Braingeneers team is combining them with AI in ways that are medically promising and genuinely hard to categorize ethically.</span>
+    </div>
+    <div class="takeaway-item">
+      <span class="takeaway-num">03</span>
+      <span class="takeaway-text">China issued the world's first comprehensive organoid governance framework in April 2025. The US has no equivalent. Nobody has written guardrails specifically for organoids paired with advanced AI.</span>
+    </div>
+    <div class="takeaway-item">
+      <span class="takeaway-num">04</span>
+      <span class="takeaway-text">I'm less worried about whether this research should exist than about who ends up in charge of it. Those are different problems.</span>
+    </div>
+  </div>
+
+  <h2>01. The Room</h2>
+
+  <p>I went to see Professor David Haussler from UC Santa Cruz give a talk about organoids and AI. He leads the Braingeneers, a group of scientists, engineers, and ethicists spanning UCSC, UCSF, Stanford, UC Santa Barbara, and Washington University St. Louis. The group grows human brain tissue outside the body, interacts with it using AI, and uses what they learn to study brain diseases.</p>
+
+  <p>Two demos ran while we watched.</p>
+
+  <p>The first was called <a href="https://neuroview.braingeneers.gi.ucsc.edu/organoid-showdown?sid=cartpole-replay-demo-008-probe-cart-organoid">Organoid Showdown</a>. Someone in the room volunteered to play against the organoid, which took a certain kind of bravery given what was about to happen. On screen: a real-time raster of neural spikes from a lab-grown organoid, alongside a CartPole game. The organoid's activity was driving one side, trying to keep a virtual pole balanced. The human was driving the other. The human lost. Repeatedly. The room laughed, but it was the slightly uncomfortable kind.</p>
+
+  <p>The second was called Organoid ER. A lab member induced a seizure in the organoid. Then a hierarchy of LLM agents, given the playful labels Intern, Resident, and Attending Physician (a nod to the TV show The Pitt), watched the neural activity, identified the seizure, and administered a drug to suppress it. The organoid calmed. This happened without further human instruction after the initial induction.</p>
+
+  <h2>02. What an Organoid Actually Is</h2>
+
+  <p>An organoid is a small cluster of lab-grown tissue that mimics the structure of a real organ. Brain organoids, grown from human stem cells, are typically the size of a peppercorn. They contain real human neurons. Those neurons form real connections and fire real electrical signals.</p>
+
+  <p>It's not a model. It's living human brain tissue outside a human body.</p>
+
+  <p>In 2022, a team at Cortical Labs published a study showing that roughly 800,000 neurons plated on a chip could learn to play a simplified version of Pong within five minutes. In 2025, the same company launched the CL1, described as the world's first commercially available biological computer, priced at $35,000, gated behind ethics approvals. The Braingeneers lab works at the more medically grounded end: modeling developmental brain diseases, investigating psychiatric conditions, working toward treatments for the roughly 250 genes most strongly implicated in neurodevelopmental disorders.</p>
+
+  <p>There's also the energy angle: a human brain runs on about 20 watts. Large AI systems require orders of magnitude more. If organoids can do real computation at anywhere near biological efficiency, that changes the economics of the whole thing.</p>
+
+  <p>There's a real difference between studying neural tissue and treating it like compute, even if people in the field don't always agree where that line is.</p>
+
+  <h2>03. Where the Ethical Questions Actually Live</h2>
+
+  <p>The academic neuroethics literature tends to cluster around one question: can an organoid become conscious? It's a fair question, and genuinely difficult. There's no scientific consensus on what consciousness is. There's no reliable way to detect it in disembodied tissue. A precautionary principle is starting to appear in the literature: if we can't rule consciousness out, and the cost of being wrong is high, treat the tissue as if it might experience something.</p>
+
+  <p>Sitting in that room, it wasn't the thing I found myself worrying about most.</p>
+
+  <p>People were asking questions about ownership and purpose almost before the demos finished. Several audience questions quickly jumped to scale. What happens if you don't have one organoid, but thousands? Or millions? At that point you're no longer talking only about disease models. You're talking about something that starts to look like a new computing substrate. A research tool and a compute platform are not the same thing, and the governance frameworks for one don't necessarily cover the other.</p>
+
+  <p>Commercial activity is moving faster than the field's shared rules. Stanford neuroscientist Sergiu Pasca has said publicly that inflated claims about biocomputing could invite regulatory overreaction that shuts down work with genuine therapeutic value. That's a real concern. It's also the kind of argument that gets used to avoid oversight, and those two things are not always easy to separate.</p>
+
+  <h2>04. The Governance Gap</h2>
+
+  <p>China issued what appears to be the first national ethical guideline for human organoid research in April 2025. It adopts a preventive model: assess ethical risks before the experiment runs, not after. The Asia Pacific Neuroethics Working Group published recommendations the previous November, following an interdisciplinary meeting in Singapore. Both represent real effort to get ahead of the technology.</p>
+
+  <p>The US has a framework from the National Academies for organoid transplantation into animals. It addresses concerns like whether a host animal might acquire "altered behaviors wholly atypical of their species." Haussler noted, and I found no evidence to contradict him, that the US appears to lack an equivalent national framework specifically for human brain organoids integrated with advanced AI.</p>
+
+  <p>You could swap "AI system" for "animal" in the existing framework and get a starting point. It's not enough. AI is already doing human-like things without any biological tissue involved. Where the neurons come from isn't really the question. What the system does and who controls it is.</p>
+
+  <p>One thing I hadn't expected was how much of the conversation turned into a debate about terminology. People could describe what the tissue was doing. They could describe what the AI was doing. But nobody seemed entirely sure what to call the combined system, or who had standing to regulate it. The problem isn't just missing regulation; it's that people still disagree on what exactly this system is. There are academic papers working on this. There are no binding rules.</p>
+
+  <p>Even if rules get written, who writes them matters. When a few institutions set the rules, the rules tend to reflect their priorities. We've watched that play out in AI already.</p>
+
+  <h2>05. The Question I Don't Have an Answer To</h2>
+
+  <p>The biomedical value seems real to me. If these models help us understand schizophrenia or Alzheimer's better, that's enormously important. There's a lot of suffering in those diseases, and the current tools are not good enough.</p>
+
+  <p>But careful academic intent doesn't govern what a technology actually becomes. The commercial sector isn't waiting for governance frameworks. Cortical Labs is selling biological computers today. The startups Haussler mentioned aren't all asking what's ethical. Some are asking what's profitable.</p>
+
+  <p>I don't know where the line should be. Between using organoids to model disease and treating them as compute infrastructure. Between research with a genuine therapeutic goal and something harder to categorize. Between governance that slows important work and the absence of governance that lets the defaults get set by whoever moves fastest.</p>
+
+  <p>I sat in that room and watched neurons I couldn't see, firing in patterns I couldn't read, keeping a pole upright. An AI agent, playing a doctor, administered a drug to tissue it will never meet, in response to a seizure it recognized from electrical noise.</p>
+
+  <p>It worked.</p>
+
+  <p>Walking out, I still wasn't sure what to call what I'd watched. I think most people in the room felt that ambiguity too. I'd genuinely like to know how you think about it.</p>
+
+  <div class="disclosure">
+    Disclosure. I attended the UCSC Braingeneers talk in June 2026 as a member of the public. I have no financial relationship with UCSC, Cortical Labs, the Braingeneers group, or any company mentioned here. Published June 2026.
+  </div>
+
+</body>
+</html>
